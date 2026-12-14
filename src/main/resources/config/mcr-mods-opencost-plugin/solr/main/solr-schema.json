@@ -1,0 +1,11 @@
+[
+  {
+    "add-field": {
+      "name": "opencost",
+      "type": "string",
+      "multiValued": false,
+      "indexed": true,
+      "stored": true
+    }
+  }
+]
